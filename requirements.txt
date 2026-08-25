@@ -6,3 +6,4 @@ Werkzeug==3.0.0
 email-validator
 gunicorn
 requests
+dotenv
